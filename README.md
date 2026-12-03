@@ -16,7 +16,7 @@
 ## ผลการทดสอบการทำงาน
 
 ### ภาพแสดงสถานะระบบตอนปกติ (Online)
-![Server Online](docs/screenshots/dashboard-online.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 101250" src="https://github.com/user-attachments/assets/13c980f0-547b-475c-ab58-07b28cd996ec" />
 
 ### ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
-![Server Offline](docs/screenshots/dashboard-offline.png)
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 101135" src="https://github.com/user-attachments/assets/a0883c8b-586a-4084-ad8e-8c53ae519060" />
